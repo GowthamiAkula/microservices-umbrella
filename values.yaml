@@ -1,0 +1,8 @@
+frontend:
+  replicaCount: 2
+
+backend:
+  replicaCount: 2
+
+database:
+  replicaCount: 1
